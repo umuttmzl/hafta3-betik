@@ -1,0 +1,55 @@
+def fibo(n):
+    if n==0:
+        return 1
+    if n==1:
+        return 1
+    else:
+        return fibo(n-1)+fibo(n-2)
+
+A=fibo(5)
+print(A)
+
+
+
+print(f.read())
+
+dizim=["irmak","sude","damla","miray"]
+
+for i in dizim:
+
+    with open("umutt.txt", "a") as f:
+        f.write("\n")
+        f.write(i)
+
+try:
+    f = open("umut.txt", 'x', encoding="utf-8")
+
+except:
+    print("Bu dosya zaten var")
+
+
+
+from yfs import *
+
+print(len(sozluk))
+
+x = sozluk.keys()
+print(x)
+
+for x in sozluk.values():
+    print((x))
+
+
+
+
+from yfs2 import umutl
+
+k=[]
+
+for i in umut:
+    print(i)
+    print(len(i))
+    x=i["date"]
+    k.append(x)
+
+print(k)
